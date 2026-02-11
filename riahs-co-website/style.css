@@ -1,0 +1,278 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial Rounded MT Bold", Arial, sans-serif;
+}
+
+body {
+  background-color: #fde8d9;
+  color: #5a3a2e;
+}
+
+/* HEADER */
+.header {
+  background: #ffc6dc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header .logo {
+  height: 40px; /* adjust size as needed */
+  width: auto; /* maintain aspect ratio */
+  object-fit: contain;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ff5fa2;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bold;
+}
+
+.slideshow {
+  max-width: 100%;
+  height: 380px;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.slides {
+  display: none;
+  width: 100%;
+  height: 100%;
+}
+
+.slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Fade animation */
+.fade {
+  animation: fadeEffect 1.5s;
+}
+
+@keyframes fadeEffect {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* Dots */
+.dots {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  margin: 0 4px;
+  background-color: rgba(255,255,255,0.6);
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: white;
+}
+
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px 10px 20px; 
+  background-color: #ffeee5; 
+}
+
+.hero h1, .about h2 {
+  color: #4b2b22;
+  font-family: 'Fredericka the Great', cursive;
+  font-size: 8rem;
+}
+
+.tagline {
+  margin-top: 0;
+  font-family: 'Great Vibes', cursive;
+  font-size: 4rem;
+}
+
+.description {
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  color: #5a3a2e;
+  font-size: 1rem;
+}
+
+.cta {
+  background: #ff5fa2;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* PRODUCTS */
+.products-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  width: 200px; /* adjust as needed */
+  text-align: center;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card img {
+  width: 100%;
+  display: block;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+
+.product-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.products-preview {
+  background-color: #ffeee5;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+/* ABOUT */
+.about {
+  background: linear-gradient(#ffd6e8, #ff5fa2);
+  text-align: center;
+  padding: 80px 20px;
+  color: white;
+}
+
+.about {
+  background: linear-gradient(to bottom, #ffeee5, #fb55a1);
+  padding: 60px 20px;
+}
+
+.about h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.about h2 {
+  color: #4b2b22;
+  font-family: 'Fredericka the Great', cursive; /* heading font */
+  font-size: 2.rem;
+}
+
+.about p {
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #5a3a2e;
+  font-size: 1.2rem;
+}
+
+.wave {
+  margin-top: 30px;
+  font-size: 80px;
+}
+
+/* FOOTER */
+.footer {
+  background: #fb55a1;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.copyright {
+  width: 100%;
+  text-align: left;
+  margin-top: 20px;
+}
+
+/* ===== Sprinkles Animation ===== */
+
+body {
+  position: relative;
+}
+
+/* SPRINKLE CONTAINERS */
+.sprinkle-container {
+  position: fixed;
+  top: 100px; /* starts just under header */
+  width: 400px;
+  height: 80vh;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.sprinkle-container.left {
+  left: 0;
+}
+
+.sprinkle-container.right {
+  right: 0;
+}
+
+/* INDIVIDUAL SPRINKLES */
+.sprinkle {
+  position: absolute;
+  top: -20px;
+  width: 6px;
+  height: 12px;
+  border-radius: 3px;
+  opacity: 0.9;
+  animation: fall linear infinite;
+}
+
+/* FALL ANIMATION */
+@keyframes fall {
+  0% {
+    transform: translate(0, 0) rotate(var(--rotate));
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--drift), 80vh) rotate(var(--rotate));
+    opacity: 0;
+  }
+}

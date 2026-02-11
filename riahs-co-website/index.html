@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Riah’s Co.</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&family=Fredericka+the+Great&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+  <a href="index.html">
+    <img src="images/logo.png" alt="Riah's Co. Logo" class="logo">
+  </a>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="slideshow">
+  <div class="slides fade">
+    <img src="images/slide1.jpg" alt="Phone charms">
+  </div>
+
+  <div class="slides fade">
+    <img src="images/slide2.jpg" alt="Junk cases">
+  </div>
+
+  <div class="slides fade">
+    <img src="images/slide3.jpg" alt="Bracelets">
+  </div>
+
+  <div class="dots">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+ <!-- SPRINKLES ANIMATION -->
+<div class="sprinkle-container left"></div>
+<div class="sprinkle-container right"></div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+     <h1>RIAH’S CO.</h1>
+    <p class="tagline">Where design carries meaning</p>
+    <p class="description">
+      Riah’s Co. is a creative brand focused on designing thoughtful,
+      customizable products that blend style, function, and meaning
+      for everyday life.
+    </p>
+    <button class="cta">ORDER NOW</button>
+  </section>
+
+  <!-- PRODUCTS PREVIEW -->
+  <section class="products-preview">
+  <div class="products-container">
+    <!-- Phone Charms -->
+    <a href="products.html#phone-charms" class="product-link">
+      <div class="product-card">
+        <img src="images/phone-charms.jpg" alt="Phone Charms">
+        <h3>PHONE CHARMS</h3>
+        <p>POPULAR</p>
+      </div>
+    </a>
+    <!-- Junk Cases -->
+    <a href="products.html#junk-cases" class="product-link">
+      <div class="product-card">
+        <img src="images/junk-cases.jpg" alt="Junk Cases">
+        <h3>JUNK CASES</h3>
+        <p>NEW</p>
+      </div>
+    </a>
+    <!-- Greeting Cards -->
+    <a href="products.html#greeting-cards" class="product-link">
+      <div class="product-card">
+        <img src="images/greeting-cards.jpg" alt="Greeting Cards">
+        <h3>GREETING CARDS</h3>
+        <p>SEASONAL</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>ABOUT RIAH’S CO.</h2>
+    <p>
+     Riah’s Co. was created by 15 year old Zeriah Richards as a space for creativity without limits. Each piece is designed with intention, allowing art, self expression, and individuality to come together in meaningful ways.
+    </p>
+    <div class="wave">〰〰〰</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div>
+      <p><strong>Socials:</strong></p>
+      <p>@beadedfairyland</p>
+    </div>
+    <div>
+      <p><strong>Email:</strong></p>
+      <p>riah.dreamland@gmail.com</p>
+    </div>
+    <p class="copyright">© 2025 Riah’s Co.</p>
+  </footer>
+
+<script>
+const colors = ["#ff9aa2", "#ffdac1", "#e2f0cb", "#b5ead7", "#c7ceea"];
+
+function createSprinkle(container) {
+  const sprinkle = document.createElement("div");
+  sprinkle.classList.add("sprinkle");
+
+  sprinkle.style.left = Math.random() * 100 + "%";
+  sprinkle.style.backgroundColor =
+    colors[Math.floor(Math.random() * colors.length)];
+
+  const duration = 3 + Math.random() * 3;
+  sprinkle.style.animationDuration = duration + "s";
+
+  // NEW MAGIC ✨
+  const drift = (Math.random() - 0.5) * 120; // left or right
+  const rotate = (Math.random() - 0.5) * 60; // tilt angle
+
+  sprinkle.style.setProperty("--drift", drift + "px");
+  sprinkle.style.setProperty("--rotate", rotate + "deg");
+
+  container.appendChild(sprinkle);
+
+  setTimeout(() => {
+    sprinkle.remove();
+  }, duration * 1000);
+}
+
+setInterval(() => {
+  document
+    .querySelectorAll(".sprinkle-container")
+    .forEach(container => createSprinkle(container));
+}, 300);
+</script>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let slides = document.getElementsByClassName("slides");
+  let dots = document.getElementsByClassName("dot");
+
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+
+  slideIndex++;
+  if (slideIndex > slides.length) { slideIndex = 1 }
+
+  for (let i = 0; i < dots.length; i++) {
+    dots[i].classList.remove("active");
+  }
+
+  slides[slideIndex - 1].style.display = "block";
+  dots[slideIndex - 1].classList.add("active");
+
+  setTimeout(showSlides, 4000); // 4 seconds
+}
+</script>
+
+</body>
+</html>
