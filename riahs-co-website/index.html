@@ -1,180 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Riah’s Co.</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5ef">
+  <meta name="description" content="Discover Riah’s Co. — creative, thoughtful pieces designed to bring personality to everyday life.">
+  <title>Home | Riah’s Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Great+Vibes&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&family=Fredericka+the+Great&family=Great+Vibes&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
 </head>
 <body>
-
-  <!-- HEADER -->
-  <header class="header">
-  <a href="index.html">
-    <img src="images/logo.png" alt="Riah's Co. Logo" class="logo">
-  </a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="products.html">Products</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="sprinkle-layer" data-sprinkles aria-hidden="true"></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Riah’s Co. home"><img src="images/logo.png" alt="Riah’s Co."></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">Our story</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
 </header>
-
-<section class="slideshow">
-  <div class="slides fade">
-    <img src="images/phone-charms.jpg" alt="Phone charms">
-  </div>
-
-  <div class="slides fade">
-    <img src="images/junk-cases.jpg" alt="Junk cases">
-  </div>
-
-  <div class="slides fade">
-    <img src="images/bracelets.jpg" alt="Bracelets">
-  </div>
-
-  <div class="slides fade">
-    <img src="images/greeting-cards.jpg" alt="Greeting cards">
-  </div>
-
-  <div class="dots">
-    <span class="dot"></span>
-    <span class="dot"></span>
-    <span class="dot"></span>
-  </div>
-</section>
-
- <!-- SPRINKLES ANIMATION -->
-<div class="sprinkle-container left"></div>
-<div class="sprinkle-container right"></div>
-
-  <!-- HERO SECTION -->
-  <section class="hero">
-     <h1>RIAH’S CO.</h1>
-    <p class="tagline">Where design carries meaning</p>
-    <p class="description">
-      Riah’s Co. is a creative brand focused on designing thoughtful,
-      customizable products that blend style, function, and meaning
-      for everyday life.
-    </p>
-    <button class="cta">ORDER NOW</button>
+<main id="main">
+  <section class="hero section-wrap">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✳</span> A little something lovely</p>
+      <h1>RIAH’S <span>CO.</span></h1>
+      <p class="hero-script">Where design carries meaning</p>
+      <p class="hero-description">Creative pieces, thoughtful details and a little room to express exactly who you are. Made to bring personality to the everyday.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="products.html">Explore the collection <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="about.html">Get to know us <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-note"><span class="note-heart" aria-hidden="true">♡</span> Made with creativity. Chosen with you in mind.</div>
+    </div>
+    <div class="hero-gallery reveal" data-carousel aria-label="A look at Riah’s Co. creations">
+      <div class="gallery-frame">
+        <figure class="gallery-slide is-active" data-carousel-slide>
+          <img src="images/phone-charms.jpg" alt="A selection of colourful phone charms" fetchpriority="high">
+          <figcaption><span>01 / Everyday details</span><strong>Phone charms</strong></figcaption>
+        </figure>
+        <figure class="gallery-slide" data-carousel-slide hidden>
+          <img src="images/junk-cases.jpg" alt="Decorated junk-style phone cases" loading="lazy">
+          <figcaption><span>02 / Made to stand out</span><strong>Junk cases</strong></figcaption>
+        </figure>
+        <figure class="gallery-slide" data-carousel-slide hidden>
+          <img src="images/greeting-cards.jpg" alt="Creative greeting cards" loading="lazy">
+          <figcaption><span>03 / Words with feeling</span><strong>Greeting cards</strong></figcaption>
+        </figure>
+        <span class="gallery-sticker" aria-hidden="true">made<br>with ♡</span>
+      </div>
+      <div class="gallery-toolbar">
+        <span class="gallery-caption">A peek into our little world</span>
+        <div class="gallery-controls">
+          <button type="button" class="round-control" data-carousel-prev aria-label="Previous image">←</button>
+          <div class="gallery-dots" aria-label="Choose an image">
+            <button type="button" class="gallery-dot is-active" data-carousel-dot="0" aria-label="Show phone charms" aria-current="true"></button>
+            <button type="button" class="gallery-dot" data-carousel-dot="1" aria-label="Show junk cases"></button>
+            <button type="button" class="gallery-dot" data-carousel-dot="2" aria-label="Show greeting cards"></button>
+          </div>
+          <button type="button" class="round-control" data-carousel-next aria-label="Next image">→</button>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- PRODUCTS PREVIEW -->
-  <section class="products-preview">
-  <div class="products-container">
-    <!-- Phone Charms -->
-    <a href="products.html#phone-charms" class="product-link">
-      <div class="product-card">
-        <img src="images/phone-charms.jpg" alt="Phone Charms">
-        <h3>PHONE CHARMS</h3>
-        <p>POPULAR</p>
-      </div>
-    </a>
-    <!-- Junk Cases -->
-    <a href="products.html#junk-cases" class="product-link">
-      <div class="product-card">
-        <img src="images/junk-cases.jpg" alt="Junk Cases">
-        <h3>JUNK CASES</h3>
-        <p>NEW</p>
-      </div>
-    </a>
-    <!-- Greeting Cards -->
-    <a href="products.html#greeting-cards" class="product-link">
-      <div class="product-card">
-        <img src="images/greeting-cards.jpg" alt="Greeting Cards">
-        <h3>GREETING CARDS</h3>
-        <p>SEASONAL</p>
-      </div>
-    </a>
-  </div>
-</section>
-
-
-  <!-- ABOUT -->
-  <section class="about">
-    <h2>ABOUT RIAH’S CO.</h2>
-    <p>
-     Riah’s Co. was created by 15 year old Zeriah Richards as a space for creativity without limits. Each piece is designed with intention, allowing art, self expression, and individuality to come together in meaningful ways.
-    </p>
-    <div class="wave">〰〰〰</div>
+  <section class="promise-strip" aria-label="The Riah’s Co. approach">
+    <div><span aria-hidden="true">✿</span> Creative by nature</div><i aria-hidden="true"></i>
+    <div><span aria-hidden="true">♡</span> Thoughtful by design</div><i aria-hidden="true"></i>
+    <div><span aria-hidden="true">✧</span> Made to feel like you</div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div>
-      <p><strong>Socials:</strong></p>
-      <p>@beadedfairyland</p>
+  <section class="collection-section section-wrap">
+    <div class="section-heading reveal">
+      <p class="eyebrow">A few of our favourites</p>
+      <h2>Little things, <em>big personality.</em></h2>
+      <p>Explore a few of the things that make Riah’s Co. what it is. There’s always room for a personal touch.</p>
     </div>
-    <div>
-      <p><strong>Email:</strong></p>
-      <p>riah.dreamland@gmail.com</p>
+    <div class="category-grid">
+      <a class="category-card category-card-tall reveal" href="products.html#phone-charms">
+        <div class="category-image"><img src="images/phone-charms.jpg" alt="Phone charms" loading="lazy"><span class="card-arrow" aria-hidden="true">↗</span></div>
+        <div class="category-meta"><div><span>01 / Accessories</span><h3>Phone charms</h3></div><span class="category-link">Explore</span></div>
+      </a>
+      <a class="category-card reveal" href="products.html#junk-cases">
+        <div class="category-image"><img src="images/junk-cases.jpg" alt="Junk cases" loading="lazy"><span class="card-arrow" aria-hidden="true">↗</span></div>
+        <div class="category-meta"><div><span>02 / Personal style</span><h3>Junk cases</h3></div><span class="category-link">Explore</span></div>
+      </a>
+      <a class="category-card reveal" href="products.html#greeting-cards">
+        <div class="category-image"><img src="images/greeting-cards.jpg" alt="Greeting cards" loading="lazy"><span class="card-arrow" aria-hidden="true">↗</span></div>
+        <div class="category-meta"><div><span>03 / Paper goods</span><h3>Greeting cards</h3></div><span class="category-link">Explore</span></div>
+      </a>
     </div>
-    <p class="copyright">© 2025 Riah’s Co.</p>
-  </footer>
+    <div class="center-action reveal"><a class="button button-outline" href="products.html">See all creations <span aria-hidden="true">→</span></a></div>
+  </section>
 
-<script>
-const colors = ["#ff9aa2", "#ffdac1", "#e2f0cb", "#b5ead7", "#c7ceea"];
+  <section class="story-band">
+    <div class="story-inner section-wrap">
+      <div class="story-image reveal"><img src="images/greeting-cards.jpg" alt="A glimpse of the creative details behind Riah’s Co." loading="lazy"><span class="story-stamp" aria-hidden="true">A little<br>extra love</span></div>
+      <div class="story-copy reveal">
+        <p class="eyebrow">A brand with heart</p>
+        <h2>It’s the little details that make it <em>yours.</em></h2>
+        <p>Riah’s Co. began with a love for creativity and the joy of making everyday things feel more personal. It’s a space for self-expression, thoughtful design and pieces that let your individuality shine.</p>
+        <a class="text-link" href="about.html">The story behind Riah’s Co. <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
 
-function createSprinkle(container) {
-  const sprinkle = document.createElement("div");
-  sprinkle.classList.add("sprinkle");
+  <section class="closing-cta section-wrap reveal">
+    <span class="cta-flower" aria-hidden="true">✿</span>
+    <p class="eyebrow">Have an idea in mind?</p>
+    <h2>Let’s make something <em>meaningful.</em></h2>
+    <p>Tell us what you’re thinking, ask about a piece or simply say hello. We’d love to hear from you.</p>
+    <a class="button button-primary" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+  </section>
+</main>
 
-  sprinkle.style.left = Math.random() * 100 + "%";
-  sprinkle.style.backgroundColor =
-    colors[Math.floor(Math.random() * colors.length)];
-
-  const duration = 3 + Math.random() * 3;
-  sprinkle.style.animationDuration = duration + "s";
-
-  // NEW MAGIC ✨
-  const drift = (Math.random() - 0.5) * 120; // left or right
-  const rotate = (Math.random() - 0.5) * 60; // tilt angle
-
-  sprinkle.style.setProperty("--drift", drift + "px");
-  sprinkle.style.setProperty("--rotate", rotate + "deg");
-
-  container.appendChild(sprinkle);
-
-  setTimeout(() => {
-    sprinkle.remove();
-  }, duration * 1000);
-}
-
-setInterval(() => {
-  document
-    .querySelectorAll(".sprinkle-container")
-    .forEach(container => createSprinkle(container));
-}, 300);
-</script>
-
-<script>
-let slideIndex = 0;
-showSlides();
-
-function showSlides() {
-  let slides = document.getElementsByClassName("slides");
-  let dots = document.getElementsByClassName("dot");
-
-  for (let i = 0; i < slides.length; i++) {
-    slides[i].style.display = "none";
-  }
-
-  slideIndex++;
-  if (slideIndex > slides.length) { slideIndex = 1 }
-
-  for (let i = 0; i < dots.length; i++) {
-    dots[i].classList.remove("active");
-  }
-
-  slides[slideIndex - 1].style.display = "block";
-  dots[slideIndex - 1].classList.add("active");
-
-  setTimeout(showSlides, 4000); // 4 seconds
-}
-</script>
-
+<footer class="site-footer">
+  <div class="footer-main section-wrap">
+    <div class="footer-brand">
+      <a href="index.html" aria-label="Riah’s Co. home"><img src="images/logo.png" alt="Riah’s Co."></a>
+      <p>Where design carries meaning.</p>
+    </div>
+    <div class="footer-links"><strong>Explore</strong><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">Our story</a><a href="contact.html">Contact</a></div>
+    <div class="footer-links"><strong>Say hello</strong><a href="mailto:riah.dreamland@gmail.com">riah.dreamland@gmail.com</a><a href="https://www.instagram.com/beadedfairyland/" target="_blank" rel="noopener noreferrer">@beadedfairyland ↗</a></div>
+  </div>
+  <div class="footer-bottom section-wrap"><span>© <span data-year>2026</span> Riah’s Co. All rights reserved.</span><span>Created with a little extra love <b aria-hidden="true">♡</b></span></div>
+</footer>
 </body>
 </html>
